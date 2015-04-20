@@ -1,6 +1,6 @@
 # Defining parser variables #
 
-Custom variables can be defined either explicit in the code by using the `DefineVar` function or implicit by the parser. Implicit declaration will call a variable factory function provided by the user. Unlike the `muParser`, the `muParserNET` is the owner of its variable. The reason behind this change is to provide a safer operation of the library since the .NET memory is managed by its garbage collector. The garbage collector may move one object from its memory position to another, causing the `muParser` variables to reference invalid memory addresses. To solve this, was created the class `ParserVariable` where the value have its memory 'pinned', which block the GC to move the object. Only variables of type double are supported.
+Custom variables can be defined either explicit in the code by using the `DefineVar` function or implicit by the parser. Implicit declaration will call a variable factory function provided by the user. Unlike the `muParser`, the `muParserNET` is the owner of its variable. The reason behind this change is to provide a safer operation of the library since the .NET memory is managed by its garbage collector. The garbage collector may move one object from its memory position to another, causing the `muParser` variables to reference invalid memory addresses. To solve this, was created the class `ParserVariable` where the value have its memory 'pinned', which block the GC from moving the object. Only variables of type double are supported.
 
 ## Explicitely defining variables ##
 
