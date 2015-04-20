@@ -7,3 +7,4 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
 ## User guide ##
 
 - [Getting started](https://github.com/amomra/muParserNET/wiki/Getting-started)
+- [Setting and valuating an expression](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression)
