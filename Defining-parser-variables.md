@@ -31,3 +31,14 @@ ParserVariable v = variables["varName"];
 foreach(var variable in variables)
     Console.WriteLine("Name: {0} | Value: {1}", variable.Key, variable.Value.Value);
 ```
+
+## Removing variables ##
+
+Removing the variables can be done using the `ClearVar` and `RemoveVar` functions.
+```C#
+// remove all variables
+parser.ClearVar();
+
+// remove a single variable by name
+parser.RemoveVar("a");
+```
