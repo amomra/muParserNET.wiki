@@ -14,3 +14,7 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
   - [Bulk mode evaluations](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression#bulk-mode-evaluations)
 - [Defining identifier charsets](https://github.com/amomra/muParserNET/wiki/Defining-identifier-charsets)
 - [Defining parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables)
+  - [Explicitely defining variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#explicitely-defining-variables)
+  - [Implicit creation of new variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#implicit-creation-of-new-variables)
+  - [Querying parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#querying-parser-variables)
+  - [Removing variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#removing-variables)
