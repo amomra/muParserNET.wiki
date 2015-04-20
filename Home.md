@@ -18,3 +18,7 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
   - [Implicit creation of new variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#implicit-creation-of-new-variables)
   - [Querying parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#querying-parser-variables)
   - [Removing variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#removing-variables)
+- [Defining constants](https://github.com/amomra/muParserNET/wiki/Defining-constants)
+  - [Defining parser constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#defining-parser-constants)
+  - [Querying parser constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#querying-parser-constants)
+  - [Removing constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#removing-constants)
