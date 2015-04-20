@@ -7,4 +7,10 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
 ## User guide ##
 
 - [Getting started](https://github.com/amomra/muParserNET/wiki/Getting-started)
-- [Setting and valuating an expression](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression)
+- [Setting and evaluating an expression](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression)
+  - [Setting the expression](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression#setting-the-expression)
+  - [Single return expression evaluation](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression#single-return-expression-evaluation)
+  - [Multiple return expression evaluation](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression#multiple-return-expression-evaluation)
+  - [Bulk mode evaluations](https://github.com/amomra/muParserNET/wiki/Evaluating-an-expression#bulk-mode-evaluations)
+- [Defining identifier charsets](https://github.com/amomra/muParserNET/wiki/Defining-identifier-charsets)
+- [Defining parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables)
