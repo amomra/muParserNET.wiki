@@ -23,3 +23,6 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
   - [Querying parser constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#querying-parser-constants)
   - [Removing constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#removing-constants)
 - [Setting custom value recognition callbacks](https://github.com/amomra/muParserNET/wiki/Setting-custom-value-recognition-callbacks)
+- [Defining functions](https://github.com/amomra/muParserNET/wiki/Defining-functions)
+  - [Defining parser functions](https://github.com/amomra/muParserNET/wiki/Defining-functions#defining-parser-functions)
+  - [Bulk mode functions](https://github.com/amomra/muParserNET/wiki/Defining-functions#bulk-mode-functions)
