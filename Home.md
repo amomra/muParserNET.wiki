@@ -22,3 +22,4 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
   - [Defining parser constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#defining-parser-constants)
   - [Querying parser constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#querying-parser-constants)
   - [Removing constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#removing-constants)
+- [Setting custom value recognition callbacks](https://github.com/amomra/muParserNET/wiki/Setting-custom-value-recognition-callbacks)
