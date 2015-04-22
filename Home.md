@@ -30,3 +30,4 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
   - [Unary operators](https://github.com/amomra/muParserNET/wiki/Defining-operators#unary-operators)
   - [Binary operators](https://github.com/amomra/muParserNET/wiki/Defining-operators#binary-operators)
   - [Disable built-in operators](https://github.com/amomra/muParserNET/wiki/Defining-operators#disable-built-in-operators)
+- [Localization](https://github.com/amomra/muParserNET/wiki/Localization)
