@@ -9,7 +9,7 @@
 5. [Defining parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables)
   1. [Explicitely defining variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#explicitely-defining-variables)
   2. [Implicit creation of new variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#implicit-creation-of-new-variables)
-  3; [Querying parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#querying-parser-variables)
+  3. [Querying parser variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#querying-parser-variables)
   4. [Removing variables](https://github.com/amomra/muParserNET/wiki/Defining-parser-variables#removing-variables)
 6. [Defining constants](https://github.com/amomra/muParserNET/wiki/Defining-constants)
   1. [Defining parser constants](https://github.com/amomra/muParserNET/wiki/Defining-constants#defining-parser-constants)
