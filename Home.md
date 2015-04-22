@@ -26,3 +26,7 @@ Most of the documentation on this Wiki was copied and modifed from [the `muParse
 - [Defining functions](https://github.com/amomra/muParserNET/wiki/Defining-functions)
   - [Defining parser functions](https://github.com/amomra/muParserNET/wiki/Defining-functions#defining-parser-functions)
   - [Bulk mode functions](https://github.com/amomra/muParserNET/wiki/Defining-functions#bulk-mode-functions)
+- [Defining parser operators](https://github.com/amomra/muParserNET/wiki/Defining-operators)
+  - [Unary operators](https://github.com/amomra/muParserNET/wiki/Defining-operators#unary-operators)
+  - [Binary operators](https://github.com/amomra/muParserNET/wiki/Defining-operators#binary-operators)
+  - [Disable built-in operators](https://github.com/amomra/muParserNET/wiki/Defining-operators#disable-built-in-operators)
