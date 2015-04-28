@@ -15,17 +15,10 @@ double MyCallback(double val)
     return val / 1000.0;
 }
 ```
-For defining postfix operators and infix operators you need a valid parser instance, an identifier string, and a third parameter marking the operator as volatile (non optimizable). The last parameter is merely a hint for the parser. It is not guaranteed that optimization will take place. If a function is marked as being optimizable function calls may be replaced with a precomputed result if the parser detects that the argument is a constant. This is safe for functions as long as they always return the same result when fed with the same input parameter. (An example where optimization is not desired is a function returning random numbers.)
-
-As for `muParser` 2.2.3, `DefineInfixOprt` function have a different signature than the `DefinePostfixOprt` function. It contains an extra parameter between the second and third parameters that indicates the precedence order of the operator.
-```C#
-void DefineInfixOprt(string identifier, FunType1 func, uint precedence, bool allowOpt);
-void DefinePostfixOprt(string identifier, FunType1 func, bool allowOpt);
-```
-To define the operators:
+For defining postfix operators and infix operators you need a valid parser instance, an identifier string, and a third parameter marking the operator as volatile (non optimizable). The last parameter is merely a hint for the parser. It is not guaranteed that optimization will take place. If a function is marked as being optimizable function calls may be replaced with a precomputed result if the parser detects that the argument is a constant. This is safe for functions as long as they always return the same result when fed with the same input parameter. (An example where optimization is not desired is a function returning random numbers). To define the operators:
 ```C#
 // Define an infix operator
-parser.DefineInfixOprt("!", MyCallback, 6, false); // 6 is the default precedence value
+parser.DefineInfixOprt("!", MyCallback, false);
 
 // Define a postfix operators
 parser.DefinePostfixOprt("m", MyCallback, false);
@@ -44,11 +37,11 @@ ParserBase::DefineOprt(string ident,
 For the definition of binary operators the following parameters are required:
 - **ident**: A string representing the operator identifier. By default muParser restricts the set of characters useable in operator identifiers. You can modify this set by using the function `DefineOprtChars`.
 - **function**: The second parameter is a function pointer to a static callback function of type `FunType2`. This is the place were you have to implement your operator logic.
-- **precedence**: An integer value determining the operator precedence. When dealing with multiple operations involving binary operators without using brackets this value determines which operator is excuted first. The binary operator with the higher precedence values is executed first. For instance: In the expression 2 + 3 * 4 the result is 14 since the multiplication has a higher precedence value than the addition. For convenience `muParser` defines the enumeration `EOprtPrecedence`, which is not defined in `muParserNET`. You can use the values listed there as reference when implementing custom operators:
+- **precedence**: An integer value determining the operator precedence. When dealing with multiple operations involving binary operators without using brackets this value determines which operator is excuted first. The binary operator with the higher precedence values is executed first. For instance: In the expression 2 + 3 * 4 the result is 14 since the multiplication has a higher precedence value than the addition. For convenience `muParserNET` defines the static class `OprtPrecedence` which you can use its constants values listed here as reference when implementing custom operators:
 ```C#
 // binary operators
-OR     = 1,
-AND    = 2,
+LOR     = 1,
+LAND    = 2,
 LOGIC   = 3,  // logic operators
 CMP     = 4,  // comparsion operators
 ADD_SUB = 5,  // addition
